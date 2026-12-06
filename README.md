@@ -12,7 +12,6 @@
 
 <p align="center">
   <a href="https://rocisapps.com"><img src="https://img.shields.io/badge/rocisapps.com-0F172A?style=flat-square&logo=googlechrome&logoColor=white" alt="rocisapps.com"></a>
-  <a href="https://x.com/rocisapps"><img src="https://img.shields.io/badge/@rocisapps-000000?style=flat-square&logo=x&logoColor=white" alt="X: @rocisapps"></a>
   <a href="mailto:roee@ilouz.xyz"><img src="https://img.shields.io/badge/roee@ilouz.xyz-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=RoeeIlouz&style=flat-square&color=0F172A&label=profile+views" alt="Profile views">
 </p>
